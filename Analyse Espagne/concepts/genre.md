@@ -1,13 +1,13 @@
 ---
 type: Data Snapshot
-title: Par genre — la projection « femmes »
-description: Données du vote si seulement les femmes votaient : gauche 54 %, droite 43 %, avec détail Catalogne.
+title: "Par genre — la projection « femmes »"
+description: "Données du vote si seulement les femmes votaient : gauche 54 %, droite 43 %, avec détail Catalogne."
 tags: [espagne, 29-N, genre, femmes, catalogne, donnees]
 status: draft
-generated:
-  by: opencode/deepseek-v4.1-flash-free
-  at: 2026-12-02T12:00:00Z
+generated_by: "opencode/deepseek-v4.1-flash-free"
+generated_at: "2026-12-02T12:00:00Z"
 ---
+
 
 [Accueil](../index.md) › [Concepts](./index.md)
 

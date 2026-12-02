@@ -1,13 +1,13 @@
 ---
 type: Methodology Note
-title: Méthodologie et limites des quatre cartes
-description: Origine des estimations, conventions de lecture et avertissements sur les quatre infographies du 29-N.
+title: "Méthodologie et limites des quatre cartes"
+description: "Origine des estimations, conventions de lecture et avertissements sur les quatre infographies du 29-N."
 tags: [methodologie, cis, el-pais, limites]
 status: draft
-generated:
-  by: opencode/deepseek-v4.1-flash-free
-  at: 2026-12-02T10:00:00Z
+generated_by: "opencode/deepseek-v4.1-flash-free"
+generated_at: "2026-12-02T12:00:00Z"
 ---
+
 
 [Accueil](../index.md) › [Concepts](./index.md)
 

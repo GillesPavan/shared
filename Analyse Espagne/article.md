@@ -1,23 +1,17 @@
 ---
 type: Synthesis Article
-title: Vote et classes sociales — ce que disent les quatre cartes du 29-N
-description: Lecture transversale de quatre infographies d'estimation du vote espagnol par profession, statut d'emploi et genre, transcrites en tableaux de données.
+title: "Vote et classes sociales — ce que disent les quatre cartes du 29-N"
+description: "Lecture transversale de quatre infographies d'estimation du vote espagnol par profession, statut d'emploi et genre, transcrites en tableaux de données."
 tags: [espagne, elections, 29-N, cis, el-pais, sociologie-electorale, donnees]
 status: draft
-generated:
-  by: opencode/deepseek-v4.1-flash-free
-  at: 2026-12-02T12:00:00Z
+generated_by: "opencode/deepseek-v4.1-flash-free"
+generated_at: "2026-12-02T12:00:00Z"
 sources:
-  - id: elpais-estimation
-    title: Estimation EL PAÍS — microdonnées CIS et résultat du 29-N
-    resource: https://elpais.com/
-  - id: cis
-    title: Centre de recherches sociologiques (CIS) — microdonnées
-    resource: https://www.cis.es/
-  - id: okf
-    title: Open Knowledge Format v0.3
-    resource: https://okf.md/spec/
+  - "EL PAÍS — estimation à partir des microdonnées CIS et du résultat du 29-N : https://elpais.com/"
+  - "CIS — Centre de recherches sociologiques (microdonnées) : https://www.cis.es/"
+  - "Open Knowledge Format v0.3 — spécification : https://okf.md/spec/"
 ---
+
 
 [Accueil](./index.md) · **Article de la synthèse**
 

@@ -1,7 +1,7 @@
 ---
 okf_version: "0.3"
-title: Article de synthèse — Estimations de vote du 29-N par groupe social
-description: Bundle OKF contenant un article de synthèse et quatre infographies sur les estimations de vote espagnoles par profession, statut d'emploi et genre.
+title: "Article de synthèse — Estimations de vote du 29-N par groupe social"
+description: "Bundle OKF contenant un article de synthèse et quatre infographies sur les estimations de vote espagnoles par profession, statut d'emploi et genre."
 license: CC-BY-4.0
 ---
 

@@ -1,13 +1,13 @@
 ---
 type: Data Snapshot
-title: Par profession — le groupe « Servicios »
-description: Données du vote des employés du tertiaire : gauche 41 %, droite 56 %, PP 29 / PSOE 26 / Vox 23.
+title: "Par profession — le groupe « Servicios »"
+description: "Données du vote des employés du tertiaire : gauche 41 %, droite 56 %, PP 29 / PSOE 26 / Vox 23."
 tags: [espagne, 29-N, profession, servicios, donnees]
 status: draft
-generated:
-  by: opencode/deepseek-v4.1-flash-free
-  at: 2026-12-02T12:00:00Z
+generated_by: "opencode/deepseek-v4.1-flash-free"
+generated_at: "2026-12-02T12:00:00Z"
 ---
+
 
 [Accueil](../index.md) › [Concepts](./index.md)
 

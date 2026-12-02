@@ -1,13 +1,13 @@
 ---
 type: Data Snapshot
-title: Vue générale — carte d'ensemble et Pays basque
-description: Données de la carte nationale des estimations du 29-N avec encadré Pays basque et cadre gauche 33 % / droite 61 %.
+title: "Vue générale — carte d'ensemble et Pays basque"
+description: "Données de la carte nationale des estimations du 29-N avec encadré Pays basque et cadre gauche 33 % / droite 61 %."
 tags: [espagne, 29-N, pays-basque, vue-generale, donnees]
 status: draft
-generated:
-  by: opencode/deepseek-v4.1-flash-free
-  at: 2026-12-02T12:00:00Z
+generated_by: "opencode/deepseek-v4.1-flash-free"
+generated_at: "2026-12-02T12:00:00Z"
 ---
+
 
 [Accueil](../index.md) › [Concepts](./index.md)
 

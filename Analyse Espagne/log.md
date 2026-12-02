@@ -9,3 +9,4 @@
 * **Création** : fiche [Portabilité GitHub / VS Code](./concepts/portabilite.md).
 * **Publication** : retrait des quatre images du bundle (droits EL PAÍS) et transcription complète de leurs données en tableaux dans l'[article](./article.md) et les fiches.
 * **Publication** : ajout de [`LICENSE`](./LICENSE) (CC BY 4.0, avec mention des données tierces) et de [`.gitignore`](./.gitignore).
+* **Correctif Obsidian** : trois `description` contenaient un `:` non quoté (YAML invalide, affiché en brut/rouge dans Obsidian). Toutes les valeurs de texte sont désormais quotées et le frontmatter est aplati (`generated_by` / `generated_at`).

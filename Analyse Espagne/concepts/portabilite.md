@@ -1,12 +1,11 @@
 ---
 type: Guideline
-title: Portabilité GitHub / VS Code
-description: Conventions pour qu'un bundle OKF reste lisible et navigable dans VS Code et sur GitHub, sans casser la conformité v0.3.
+title: "Portabilité GitHub / VS Code"
+description: "Conventions pour qu'un bundle OKF reste lisible et navigable dans VS Code et sur GitHub, sans casser la conformité v0.3."
 tags: [okf, portabilite, github, vscode, navigation]
 status: stable
-generated:
-  by: opencode/deepseek-v4.1-flash-free
-  at: 2026-12-02T11:30:00Z
+generated_by: "opencode/deepseek-v4.1-flash-free"
+generated_at: "2026-12-02T12:00:00Z"
 ---
 
 [Accueil](../index.md) › [Concepts](./index.md)
@@ -15,7 +14,7 @@ generated:
 
 OKF est permissif, mais ni GitHub ni VS Code n'en connaissent les conventions : ils appliquent les règles **Markdown/GitHub Flavored Markdown**. Cette fiche fixe les règles qui satisfont les trois à la fois. Elle est réutilisable telle quelle dans les autres bundles.
 
-# Les 9 règles
+# Les 10 règles
 
 | # | Règle | Raison |
 |---|---|---|
@@ -28,6 +27,7 @@ OKF est permissif, mais ni GitHub ni VS Code n'en connaissent les conventions : 
 | 7 | **Pas de lien mort** (contrairement à OKF qui les tolère) | Un lien mort = 404 sur GitHub |
 | 8 | **Ancres ASCII** ou explicites pour les liens vers un titre | Les ancres GFM suppriment les accents |
 | 9 | **Valider les liens** avant publication | Script local ou CI |
+| 10 | **Frontmatter YAML plat et valeurs quotées** : aucun `:` non protégé dans une valeur | Un `:` non quoté invalide le YAML → Obsidian affiche tout le bloc en brut (rouge) |
 
 # Règle 1 — le point décisif
 
@@ -39,6 +39,26 @@ OKF v0.3 (§6.2) a aligné sa résolution sur celle de GitHub :
 | `../article.md` | dossier du fichier | ✅ | ✅ |
 
 Conséquence : un bundle peut être à la racine d'un dépôt **ou** dans un sous-dossier. Avec des liens absolus, seul le premier cas fonctionne.
+
+# Règle 10 — le piège YAML d'Obsidian
+
+Un `:` suivi d'une espace, dans une valeur **non quotée**, coupe le scalaire et rend le frontmatter invalide :
+
+```yaml
+# INVALIDE — le YAML ne se parse pas
+description: Données du vote si seulement les femmes votaient : gauche 54 %, droite 43 %
+
+# VALIDE
+description: "Données du vote si seulement les femmes votaient : gauche 54 %, droite 43 %"
+```
+
+Conséquence concrète : quand le YAML est invalide, **Obsidian n'affiche plus les propriétés** et montre tout le bloc en brut (rouge) en tête de note. GitHub, plus permissif, affiche simplement un tableau vide.
+
+Règles pratiques :
+
+- **Toute valeur de texte est entre guillemets** (`title`, `description`, sources…).
+- Le frontmatter reste **plat** : pas d'objet imbriqué (`generated: { by, at }` → `generated_by`, `generated_at`).
+- Les clés inconnues sont explicitement tolérées par OKF v0.3 (§4.1), la conformité n'est pas affectée.
 
 # Recette : README sans duplication
 
@@ -73,6 +93,7 @@ D'où le triptyque :
 # Liste de contrôle avant publication
 
 - [ ] Aucun lien ne commence par `/`
+- [ ] Frontmatter YAML valide : valeurs de texte quotées, aucun `:` nu
 - [ ] Aucun média sous droits dans le bundle (ou droits vérifiés)
 - [ ] Données des visuels transcrites en tableaux
 - [ ] `README.md` présent à la racine (et dans les sous-dossiers visités)

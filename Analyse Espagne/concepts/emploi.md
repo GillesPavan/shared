@@ -1,13 +1,13 @@
 ---
 type: Data Snapshot
-title: Par statut d'emploi — les « Autónomos »
-description: Données du vote des travailleurs indépendants : gauche 32 %, droite 66 %, PP 38 / Vox 23 / PSOE 19.
+title: "Par statut d'emploi — les « Autónomos »"
+description: "Données du vote des travailleurs indépendants : gauche 32 %, droite 66 %, PP 38 / Vox 23 / PSOE 19."
 tags: [espagne, 29-N, emploi, autonomos, donnees]
 status: draft
-generated:
-  by: opencode/deepseek-v4.1-flash-free
-  at: 2026-12-02T12:00:00Z
+generated_by: "opencode/deepseek-v4.1-flash-free"
+generated_at: "2026-12-02T12:00:00Z"
 ---
+
 
 [Accueil](../index.md) › [Concepts](./index.md)
 
