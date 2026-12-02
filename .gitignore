@@ -1,0 +1,16 @@
+# Éditeurs et outils locaux
+.obsidian/
+.vscode/
+
+# Systèmes d'exploitation
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Fichiers temporaires
+*.tmp
+*.bak
+*~
+
+# Médias non redistribués (droits tiers)
+images/
